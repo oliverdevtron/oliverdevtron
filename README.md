@@ -1,6 +1,6 @@
 - 👋 Hi, I’m @oliverdevtron
-- 👀 I’m interested in Python, R, C++ and C#
-- 🌱 I’m currently learning Matlab
+- 👀 I’m interested in Python, C/C++ and C#
+- 🌱 I’m currently learning R
 - 📫 How to reach me ... in the matrix
 
 <!---
